@@ -66,9 +66,6 @@ Here are a few highlights so far:
 
 ## Upcoming Activities
 
-- [DevFest Lusaka 2026](https://gdg.community.dev/events/details/google-gdg-lusaka-presents-devfest-lusaka-2026/), GDG Lusaka, Lusaka, Zambia, 26-27th November  
-  An agency at your fingertips  
-  Inference Your LLMs on the Fly: Serverless Cloud Run with GPU Acceleration  
 - [GDG Maseru DevFest Kickoff](https://gdg.community.dev/events/details/google-gdg-maseru-presents-gdg-maseru-devfest-kickoff/), GDG Maseru, Maseru, Lesotho, 11th December  
   How escaping death inspired me to develop an AI-assisted application
 - [DevFest Soweto 2026](https://gdg.community.dev/events/details/google-gdg-soweto-presents-devfest-soweto-2026/), GDG Soweto, Soweto, South Africa, 12th December  
@@ -76,6 +73,9 @@ Here are a few highlights so far:
 
 ## 2026
 
+- [DevFest Lusaka 2026](https://gdg.community.dev/events/details/google-gdg-lusaka-presents-devfest-lusaka-2026/), GDG Lusaka, Lusaka, Zambia, 26-27th November  
+  An agency at your fingertips  
+  Inference Your LLMs on the Fly: Serverless Cloud Run with GPU Acceleration  
 - [.NET Africa Conference](https://dotnet-africa.com/), Johannesburg, 24-25th November  
   A tale of .NET migration - classic to modern
 - [.NET Conf 2026](https://www.meetup.com/net-user-group-mauritius/events/317283975/), NUGM / MSCC, Moka, Mauritius, 14th November  
