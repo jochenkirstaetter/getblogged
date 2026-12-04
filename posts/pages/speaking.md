@@ -66,8 +66,6 @@ Here are a few highlights so far:
 
 ## Upcoming Activities
 
-- [GDG Maseru DevFest Kickoff](https://gdg.community.dev/events/details/google-gdg-maseru-presents-gdg-maseru-devfest-kickoff/), GDG Maseru, Maseru, Lesotho, 11th December  
-  How escaping death inspired me to develop an AI-assisted application
 - [DevFest Soweto 2026](https://gdg.community.dev/events/details/google-gdg-soweto-presents-devfest-soweto-2026/), GDG Soweto, Soweto, South Africa, 12th December  
   How escaping death inspired me to develop an AI-assisted application  
 
