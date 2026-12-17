@@ -20,8 +20,9 @@ authorSlug: joki
 publishedAt: 2026-12-17T08:03:49Z
 updatedAt: 2026-12-17T08:03:49Z
 ---
-> [!NOTE]
-> This post is part of the [2026 C# Advent calendar](https://csadvent.christmas): two C# posts a day, December 1–25.
+<div class="alert-info" style="padding: 1rem 1.25rem; border-radius: 8px; margin-bottom: 1.5rem;">
+  <p style="margin: 0;">This post is part of the <a href="https://csadvent.christmas">2026 C# Advent calendar</a>: two C# posts a day, December 1–25. Make sure to check out everyone else’s work when you’re done here.</p>
+</div>
 
 Most `.NET` teams think of [DocFX](https://dotnet.github.io/docfx/) as a narrow tool: point it at a few `.csproj` files, extract triple-slash `///` XML comments, and publish a C# class reference. That is where I started, too.
 
