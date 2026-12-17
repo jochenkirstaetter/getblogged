@@ -6,11 +6,24 @@ canonicalUrl: https://jochen.kirstaetter.name/
 isHome: true
 bodyClass: home-template
 posts:
+- title: "Using DocFX as a wholesome project documentation generator"
+  uid: using-docfx-as-wholesome-project-documentation-generator
+  date: 2026-12-17
+  formattedDate: Dec 17, 2026
+  isFirst: true
+  image: content/images/2026/12/using-docfx-as-wholesome-project-documentation-generator-card.webp
+  excerpt: "How I unified C# XML docs, 53 legacy JS files, 70 Word manuals, and 20 hours of handover videos into one DocFX portal - and how custom themes extend it."
+  authorName: Jochen Kirstätter
+  authorSlug: joki
+  authorImage: content/images/2018/10/JoKi_StAubin_100px.webp
+  primaryTag: Development
+  tagSlug: development
+  tagClass: tag-development
+  imageClass: with-image
 - title: "Customise Your Instance of Jitsi Meet"
   uid: customise-jitsi-meet
   date: 2026-09-06
   formattedDate: Sep 6, 2026
-  isFirst: true
   image: content/images/2026/09/customise-jitsi-meet-card.webp
   excerpt: "Explore practical options to customise and brand your self-hosted Jitsi Meet instance, and how to make modifications persistent across Debian and Ubuntu package upgrades."
   authorName: Jochen Kirstätter
@@ -143,19 +156,6 @@ posts:
   formattedDate: Apr 5, 2024
   image: content/images/2024/04/Gemini_Generated_Image_pxek4spxek4spxek-card.webp
   excerpt: "Despite best effort and preparation of your precious source code one day you might be facing the situation that there is one or more files in your development workspace that doesn't belong into your git repository."
-  authorName: Jochen Kirstätter
-  authorSlug: joki
-  authorImage: content/images/2018/10/JoKi_StAubin_100px.webp
-  primaryTag: Development
-  tagSlug: development
-  tagClass: tag-development
-  imageClass: with-image
-- title: "Quickstart: Use Gemini with .NET (Vertex AI)"
-  uid: quickstart-using-gemini-with-net-vertex-ai
-  date: 2024-04-03
-  formattedDate: Apr 3, 2024
-  image: content/images/2024/04/Gemini_Generated_Image-card.webp
-  excerpt: "Use Gemini in .NET in shortest time following this quickstart to configure Vertex AI on Google Cloud and add generative AI features to your apps."
   authorName: Jochen Kirstätter
   authorSlug: joki
   authorImage: content/images/2018/10/JoKi_StAubin_100px.webp
