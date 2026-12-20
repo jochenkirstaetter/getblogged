@@ -224,12 +224,14 @@ firebase hosting:channel:deploy <channel-name>
 ```
 
 #### Production Deployment
-To deploy the static site to production (`jochen.kirstaetter.name` / `getblogged-b8929`) once explicitly approved:
+To deploy the static site to production (`https://jochen.kirstaetter.name/` on Firebase project `ghostfx-jochen`) once explicitly approved:
 
 ```bash
 # 1. Full clean, production build & deploy (with pre-deploy guardrail, requires user approval)
 npm run deploy
 ```
+
+- **Live URL Reporting**: Always report the canonical custom domain (`https://jochen.kirstaetter.name/`) as the live URL after production deployments, not the default Firebase Hosting CLI subdomain (`https://ghostfx-jochen.web.app`).
 
 ---
 
