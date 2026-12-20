@@ -66,11 +66,12 @@ Here are a few highlights so far:
 
 ## Upcoming Activities
 
-- [DevFest Soweto 2026](https://gdg.community.dev/events/details/google-gdg-soweto-presents-devfest-soweto-2026/), GDG Soweto, Soweto, South Africa, 12th December  
-  How escaping death inspired me to develop an AI-assisted application  
+None scheduled at the moment. Stay tuned!
 
 ## 2026
 
+- [DevFest Soweto 2026](https://gdg.community.dev/events/details/google-gdg-soweto-presents-devfest-soweto-2026/), GDG Soweto, Soweto, South Africa, 12th December  
+  How escaping death inspired me to develop an AI-assisted application
 - [DevFest Lusaka 2026](https://gdg.community.dev/events/details/google-gdg-lusaka-presents-devfest-lusaka-2026/), GDG Lusaka, Lusaka, Zambia, 26-27th November  
   An agency at your fingertips  
   Inference Your LLMs on the Fly: Serverless Cloud Run with GPU Acceleration  
