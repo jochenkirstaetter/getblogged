@@ -12,8 +12,9 @@ const CACHE_NAME_CONTENT = 'ghostfx-content-v151-5a8b205';
 const BYPASS_ORIGINS = [
   'disqus.com',
   'disquscdn.com',
-  'www.google-analytics.com',
-  'www.googletagmanager.com',
+  'google-analytics.com',
+  'analytics.google.com',
+  'googletagmanager.com',
   'pagead2.googlesyndication.com'
 ];
 
